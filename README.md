@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/iim-lucknow-resume-template?ref=github)
 
-![IIM Lucknow Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a2213d-2029-7468-a029-7aefdce3f9fb/1796187840158.webp)
+![IIM Lucknow Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a2213d-2029-7468-a029-7aefdce3f9fb/1796187840158.webp)
 
 [Download the sample PDF](iim-lucknow-resume-template.pdf)
 
