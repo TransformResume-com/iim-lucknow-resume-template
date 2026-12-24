@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/iim-lucknow-resume-template?ref=github)
 
-![IIM Lucknow Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a2213d-2029-7468-a029-7aefdce3f9fb/1796187840158.webp)
+![IIM Lucknow Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a2213d-2029-7468-a029-7aefdce3f9fb/1798127146360.webp)
 
 [Download the sample PDF](iim-lucknow-resume-template.pdf)
 
@@ -12,6 +12,14 @@ IIM Lucknow Resume Template. A two-page A4 academic-style resume for IIM Lucknow
 - Education table, academic achievements, work experience
 - Fellowships and internships, publications and paper presentations
 - Conferences, workshops and short courses, language and other details
+
+## Who this is for
+
+Students and graduates of IIM Lucknow writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+IIM Lucknow resume template, IIM Lucknow resume, IIM Lucknow CV, A4 resume template, free resume template, resume PDF download, online resume builder.
 
 ## What is Transform Resume
 
